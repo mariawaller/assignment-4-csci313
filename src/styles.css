@@ -1,1 +1,20 @@
-/* You can add global styles to this file, and also import other style files */
+.card {
+  border-width: 2px;
+  border-radius: 12px;
+}
+
+.navbar .btn-light {
+  border: 1px solid #043e78;
+  font-weight: 500;
+  margin-left: 5px;
+}
+
+h1,
+h2 {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #0dbede;
+}
+
+.display-6 {
+  font-weight: 700;
+}
